@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiket Masuk - Disneyland</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-sky-50 text-slate-800 font-sans">
+
+  <!-- Navbar -->
+  <header class="bg-indigo-950 text-white shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-xl font-bold tracking-wide text-amber-400">
+        ✨ Disneyland
+      </a>
+      <nav class="space-x-6 text-sm font-medium">
+        <a href="index.html" class="hover:text-amber-300 transition">Beranda</a>
+        <a href="wisata.html" class="hover:text-amber-300 transition">Wisata</a>
+        <a href="tiket.html" class="text-amber-400 border-b-2 border-amber-400 pb-1">Tiket</a>
+        <a href="kontak.html" class="hover:text-amber-300 transition">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Halaman -->
+  <section class="bg-gradient-to-r from-indigo-900 via-blue-800 to-sky-700 text-white py-14 px-4 text-center">
+    <div class="max-w-3xl mx-auto">
+      <span class="bg-amber-400 text-indigo-950 text-xs font-bold uppercase px-3 py-1 rounded-full">
+        Pilihan Paket
+      </span>
+      <h1 class="text-3xl md:text-4xl font-extrabold mt-4 mb-3">
+        Harga Tiket & Paket Kunjungan
+      </h1>
+      <p class="text-sky-100 text-sm md:text-base">
+        Pilih kategori tiket sesuai kebutuhan kunjunganmu, mulai dari tiket harian hingga akses prioritas.
+      </p>
+    </div>
+  </section>
+
+  <!-- Konten Utama -->
+  <main class="max-w-6xl mx-auto px-4 py-12 space-y-12">
+
+    <!-- Pilihan Paket Tiket -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <!-- Paket 1: Reguler -->
+      <div class="bg-white rounded-2xl shadow-md p-6 border border-slate-100 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-semibold text-sky-600 uppercase">Harian</span>
+          <h2 class="text-xl font-bold text-indigo-950 mt-1">Tiket Reguler 1 Hari</h2>
+          <p class="text-2xl font-extrabold text-indigo-950 mt-3">Rp 650.000</p>
+          <p class="text-xs text-slate-500">Per orang (Dewasa / Anak &gt; 3 tahun)</p>
+
+          <ul class="mt-5 space-y-2 text-sm text-slate-600 border-t pt-4">
+            <li>✓ Akses penuh ke 4 zona tematik</li>
+            <li>✓ Termasuk semua wahana standar</li>
+            <li>✓ Nonton parade & pertunjukan malam</li>
+          </ul>
+        </div>
+
+        <a href="kontak.html" class="mt-6 block text-center bg-indigo-950 hover:bg-indigo-900 text-white text-sm font-semibold py-2.5 rounded-xl transition">
+          Pesan Reguler
+        </a>
+      </div>
+
+      <!-- Paket 2: Express Pass (Unggulan) -->
+      <div class="bg-white rounded-2xl shadow-lg p-6 border-2 border-amber-400 flex flex-col justify-between relative">
+        <div>
+          <div class="flex justify-between items-center">
+            <span class="text-xs font-semibold text-amber-600 uppercase">Paling Populer</span>
+            <span class="bg-amber-400 text-indigo-950 text-[10px] font-bold px-2.5 py-0.5 rounded-full">Hemat Waktu</span>
+          </div>
+          <h2 class="text-xl font-bold text-indigo-950 mt-1">Tiket Express Pass</h2>
+          <p class="text-2xl font-extrabold text-indigo-950 mt-3">Rp 1.150.000</p>
+          <p class="text-xs text-slate-500">Per orang (Jalur Prioritas)</p>
+
+          <ul class="mt-5 space-y-2 text-sm text-slate-600 border-t pt-4">
+            <li>✓ Semua fasilitas Tiket Reguler</li>
+            <li>✓ Jalur cepat tanpa antre di 8 wahana utama</li>
+            <li>✓ Area duduk khusus pertunjukan malam</li>
+          </ul>
+        </div>
+
+        <a href="kontak.html" class="mt-6 block text-center bg-amber-400 hover:bg-amber-300 text-indigo-950 text-sm font-bold py-2.5 rounded-xl transition">
+          Pesan Express
+        </a>
+      </div>
+
+      <!-- Paket 3: Keluarga -->
+      <div class="bg-white rounded-2xl shadow-md p-6 border border-slate-100 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-semibold text-emerald-600 uppercase">Rombongan Kecil</span>
+          <h2 class="text-xl font-bold text-indigo-950 mt-1">Paket Keluarga (4 Orang)</h2>
+          <p class="text-2xl font-extrabold text-indigo-950 mt-3">Rp 2.300.000</p>
+          <p class="text-xs text-slate-500">Hemat Rp 300.000 dari harga satuan</p>
+
+          <ul class="mt-5 space-y-2 text-sm text-slate-600 border-t pt-4">
+            <li>✓ 4 Tiket masuk harian penuh</li>
+            <li>✓ Voucher makan siang keluarga</li>
+            <li>✓ Gratis 1 cetak foto kenangan resmi</li>
+          </ul>
+        </div>
+
+        <a href="kontak.html" class="mt-6 block text-center bg-indigo-950 hover:bg-indigo-900 text-white text-sm font-semibold py-2.5 rounded-xl transition">
+          Pesan Paket Keluarga
+        </a>
+      </div>
+
+    </section>
+
+    <!-- Ketentuan Singkat -->
+    <section class="bg-white rounded-2xl shadow-md p-6 border border-slate-100">
+      <h3 class="text-xl font-bold text-indigo-950 mb-4">📌 Informasi & Ketentuan Tiket</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+        <div class="bg-sky-50 rounded-xl p-4">
+          <p class="font-bold text-indigo-950">Anak di Bawah 3 Tahun</p>
+          <p class="text-slate-600 text-xs mt-1">Gratis tiket masuk dengan pendampingan orang tua atau wali dewasa.</p>
+        </div>
+        <div class="bg-sky-50 rounded-xl p-4">
+          <p class="font-bold text-indigo-950">E-Ticket Praktis</p>
+          <p class="text-slate-600 text-xs mt-1">Cukup pindai kode QR dari ponsel di gerbang utama tanpa perlu cetak fisik.</p>
+        </div>
+        <div class="bg-sky-50 rounded-xl p-4">
+          <p class="font-bold text-indigo-950">Perubahan Jadwal</p>
+          <p class="text-slate-600 text-xs mt-1">Tanggal kunjungan dapat dijadwalkan ulang maksimal H-2 sebelum kedatangan.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-indigo-950 text-slate-300 text-center text-xs py-6 mt-12">
+    <p>&copy; 2026 Disneyland Project. Dibuat dengan Tailwind CSS.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak & Reservasi - Disneyland</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-sky-50 text-slate-800 font-sans">
+
+  <!-- Navbar -->
+  <header class="bg-indigo-950 text-white shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-xl font-bold tracking-wide text-amber-400">
+        ✨ Disneyland
+      </a>
+      <nav class="space-x-6 text-sm font-medium">
+        <a href="index.html" class="hover:text-amber-300 transition">Beranda</a>
+        <a href="wisata.html" class="hover:text-amber-300 transition">Wisata</a>
+        <a href="tiket.html" class="hover:text-amber-300 transition">Tiket</a>
+        <a href="kontak.html" class="text-amber-400 border-b-2 border-amber-400 pb-1">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Halaman -->
+  <section class="bg-gradient-to-r from-indigo-900 via-blue-800 to-sky-700 text-white py-14 px-4 text-center">
+    <div class="max-w-3xl mx-auto">
+      <span class="bg-amber-400 text-indigo-950 text-xs font-bold uppercase px-3 py-1 rounded-full">
+        Layanan Pengunjung
+      </span>
+      <h1 class="text-3xl md:text-4xl font-extrabold mt-4 mb-3">
+        Hubungi Kami & Pemesanan Tiket
+      </h1>
+      <p class="text-sky-100 text-sm md:text-base">
+        Punya pertanyaan seputar jadwal, fasilitas, atau ingin melakukan pemesanan rombongan? Kirim pesanmu di sini.
+      </p>
+    </div>
+  </section>
+
+  <!-- Konten Utama -->
+  <main class="max-w-6xl mx-auto px-4 py-12">
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+      <!-- Kolom Kiri: Formulir Pesan / Pemesanan -->
+      <section class="bg-white rounded-2xl shadow-md p-6 md:p-8 border border-slate-100">
+        <h2 class="text-xl font-bold text-indigo-950 mb-4">✉️ Kirim Pesan atau Reservasi</h2>
+
+        <form action="#" method="POST" class="space-y-4 text-sm">
+          <div>
+            <label for="nama" class="block font-semibold text-slate-700 mb-1">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required
+              class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-indigo-600">
+          </div>
+
+          <div>
+            <label for="email" class="block font-semibold text-slate-700 mb-1">Alamat Email</label>
+            <input type="email" id="email" name="email" placeholder="contoh@email.com" required
+              class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-indigo-600">
+          </div>
+
+          <div>
+            <label for="kategori" class="block font-semibold text-slate-700 mb-1">Keperluan</label>
+            <select id="kategori" name="kategori"
+              class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white focus:outline-none focus:border-indigo-600">
+              <option value="tiket">Pemesanan Tiket Kunjungan</option>
+              <option value="jadwal">Informasi Jadwal & Wahana</option>
+              <option value="rombongan">Paket Rombongan / Sekolah</option>
+              <option value="lainnya">Pertanyaan Lainnya</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="pesan" class="block font-semibold text-slate-700 mb-1">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pertanyaan atau detail rencana kunjunganmu..." required
+              class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-indigo-600"></textarea>
+          </div>
+
+          <button type="submit"
+            class="w-full bg-indigo-950 hover:bg-indigo-900 text-white font-bold py-3 rounded-xl transition">
+            Kirim Pesan Sekarang
+          </button>
+        </form>
+      </section>
+
+      <!-- Kolom Kanan: Info Kontak & Jam Operasional -->
+      <section class="space-y-6">
+        <div class="bg-white rounded-2xl shadow-md p-6 md:p-8 border border-slate-100 space-y-4">
+          <h2 class="text-xl font-bold text-indigo-950">📍 Informasi Lokasi & Layanan</h2>
+          <p class="text-slate-600 text-sm">
+            Tim layanan pelanggan kami siap membantu setiap hari untuk memastikan pengalaman liburanmu berjalan lancar.
+          </p>
+
+          <div class="space-y-3 pt-2 text-sm">
+            <div class="bg-sky-50 rounded-xl p-4">
+              <p class="font-bold text-indigo-950">Alamat Kawasan</p>
+              <p class="text-slate-600 text-xs mt-1">Jl. Impian Raya No. 1, Kawasan Wisata Terpadu</p>
+            </div>
+
+            <div class="bg-sky-50 rounded-xl p-4">
+              <p class="font-bold text-indigo-950">Telepon & WhatsApp</p>
+              <p class="text-slate-600 text-xs mt-1">(021) 555-0199 / +62 812-3456-7890</p>
+            </div>
+
+            <div class="bg-sky-50 rounded-xl p-4">
+              <p class="font-bold text-indigo-950">Email Resmi</p>
+              <p class="text-slate-600 text-xs mt-1">info@disneyland-project.id</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-indigo-950 text-white rounded-2xl shadow-md p-6">
+          <h3 class="font-bold text-amber-400 text-base">🕒 Jam Operasional Taman</h3>
+          <div class="mt-3 space-y-1 text-xs text-sky-100">
+            <p><span class="font-semibold text-white">Senin – Jumat:</span> 09.00 – 20.00 WIB</p>
+            <p><span class="font-semibold text-white">Sabtu – Minggu & Hari Libur:</span> 08.30 – 21.30 WIB</p>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-indigo-950 text-slate-300 text-center text-xs py-6 mt-12">
+    <p>&copy; 2026 Disneyland Project. Dibuat dengan Tailwind CSS.</p>
+  </footer>
+
+</body>
+</html>
